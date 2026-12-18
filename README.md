@@ -15,8 +15,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Bash         1 min                 █████████████████████░░░░   84.58 %
-TypeScript   0 secs                ████░░░░░░░░░░░░░░░░░░░░░   15.42 %
+Bash   0 secs                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
