@@ -15,7 +15,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+TypeScript   8 mins                █████████████░░░░░░░░░░░░   52.06 %
+Java         8 mins                ████████████░░░░░░░░░░░░░   47.94 %
 ```
 
 <!--END_SECTION:waka-->
